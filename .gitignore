@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+*.pot
+*.mo
+*.env
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# Node
+node_modules/
+.next/
+
+# Model/data
+*.joblib
+*.tsv
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+dist/
+
+# Env
+.env
+.env.*
+
+# Ignore large datasets and model artifacts
+backend/spam.csv
+backend/sms.tsv
+backend/spam_model.joblib
+frontend/package-lock.json
